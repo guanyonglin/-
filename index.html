@@ -1,0 +1,32 @@
+<!DOCTYPE html>                  <!-- 声明这是HTML5文档，必须放在第一行 -->
+<html lang="zh-CN">              <!-- 设置网页语言为简体中文，影响浏览器翻译/SEO -->
+<head>
+    <meta charset="UTF-8">       <!-- 设置字符编码为UTF-8，避免中文乱码 -->
+    <title>扯淡商城</title>      <!-- 网页标题，显示在浏览器标签栏，可修改为自己的商城名 -->
+    <link rel="stylesheet" href="style.css">  <!-- 引入外部CSS样式文件，href是文件路径，改路径需对应文件位置 -->
+</head>
+<body>
+<!-- 头部区域：包含logo和导航栏 -->
+<header class="头部">            <!-- header标签表示网页头部，class用于CSS样式控制 -->
+    <div class="容器">          <!-- 通用容器，控制内容宽度，所有"容器"class作用一致 -->
+        <div class="标志"><h1>扯淡商城</h1></div>  <!-- 商城logo/名称，修改h1里的文字即可改商城名 -->
+        <nav class="导航">       <!-- nav标签表示导航栏 -->
+            <a href="#" onclick="显示首页()">首页</a>  <!-- 首页链接，点击执行"显示首页()"函数，#表示不跳转页面 -->
+            <a href="#" onclick="显示购物车()">购物车 <span id="购物车数量">0</span></a>  <!-- 购物车链接，span显示购物车商品数量，id用于JS修改数值 -->
+            <a href="#" onclick="alert('暂不开放登录')">登录</a>  <!-- 登录链接，点击弹出提示框，可修改alert里的文字或替换为实际登录功能 -->
+        </nav>
+    </div>
+</header>
+
+<!-- 主内容区域：显示首页/购物车内容，由JS动态生成 -->
+<main class="主内容" id="页面容器"></main>  <!-- main标签表示网页主要内容，id用于JS动态替换里面的内容 -->
+
+<!-- 页脚区域：显示版权/个人信息 -->
+<footer class="页脚">            <!-- footer标签表示网页底部 -->
+    <div class="容器">学号: 25216950114 | 姓名: 林盛锦</div>  <!-- 页脚文字，修改这里可替换成自己的信息 -->
+</footer>
+
+<!-- 引入外部JS脚本文件，必须放在body底部，确保DOM加载完成后执行 -->
+<script src="script.js"></script> <!-- 引入外部JS文件，href是文件路径，改路径需对应文件位置 -->
+</body>
+</html>
